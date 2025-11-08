@@ -1,0 +1,54 @@
+html{
+    height:100%;
+    width:100%;
+}
+body{
+    background-image: url('purple-science-aesthetic-atoms-ejdb5wbadtbgwvrk.jpg');
+    height:100vh;
+    background-position: center;
+    background-size: cover;
+}
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.topnav{
+    overflow: hidden;
+    background-color: black;
+}
+.topnav a{
+    float:left;
+    color:rgb(118, 118, 154);
+    text-align: center;
+    padding:14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+.topnav a:hover{
+    background-color: beige;
+    color: black;
+}
+.topnav a.active{
+    background-color: aquamarine;
+    color: black;
+}
+.All{
+    margin-top: 50px;
+    height: 100px;
+    background-color: black;
+    padding: 30px;
+    color:brown;
+}
+mark{
+    background-color: rgb(95, 128, 117);
+}
+h2{
+    background-color: rgb(189, 168, 216);
+    color: white;
+}
+p{
+    color: antiquewhite;
+}
+h3{
+   color: antiquewhite; 
+}
